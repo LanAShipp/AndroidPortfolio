@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_sky"
+    tools:context=".CreditsActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="App by Landen Shipp"
+        android:textSize="36sp"
+        android:fontFamily="casual"
+        android:textAlignment="center"
+        android:background="@drawable/gammaray"
+        android:layout_marginTop="105dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sources"
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:background="@drawable/gammaray"
+        android:fontFamily="sans-serif-black"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:text="Ryland has been 90% of my sources and help. Other than that I look at stack overflow for Ideas and Geeks for Geeks for tutorials. I have yet to use them but will mention whenever I do. I mostly look back on my previous work or ask for assistance from my classmates"
+        android:layout_marginBottom="24dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="How To Play"
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:background="@drawable/gammaray"
+        android:fontFamily="sans-serif-black"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFF"
+        android:text="MadLibs: Follow the hints in the textboxes then press generate\n\nSciFi name Generator: follow the hints and press generate\n\nGuess a Number Game: Start a new game, type in your answer, press the guess button, get the best score you can!"
+        />
+
+</LinearLayout>

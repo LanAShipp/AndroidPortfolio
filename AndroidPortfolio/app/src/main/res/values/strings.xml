@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">AndroidPortfolio</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">AboutMe</string>
+    <string name="menu_MadLibs">MadLib</string>
+    <string name="menu_SciFi">SciFi Name Generator</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="menu_gng">Guess A Number</string>
+    <string name="adjective">Adjective</string>
+    <string name="noun">Noun</string>
+    <string name="pronoun">Person - like mom, john cena</string>
+    <string name="verb">Verb/Action</string>
+    <string name="animal">Animal or pet</string>
+    <string name="adverb">Adverb</string>
+    <string name="planet_name">Fantasy planet name</string>
+    <string name="random">Random</string>
+    <string name="m3">MadLib 3: Astronautica</string>
+    <string name="m2">MadLib 2: Sweet dreams</string>
+    <string name="m1">MadLib 1: little nightmares</string>
+    <string name="ml_title">Mad Lib</string>
+    <string name="blank">blank</string>
+    <string name="genBTN">Generate Story</string>
+    <string name="RTBTN">Return to the menu</string>
+    <string name="GNG_Title">Guess A Number Game</string>
+    <string name="title_activity_settings">Settings</string>
+    <string name="title_Credits">Credits</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+    <string name="action_credits">Credits</string>
+    <string name="pokemon">Pokemon</string>
+    <string name="doodle">Doodle</string>
+    <string name="favorite_pokemon">Favorite Pokemon</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+</resources>

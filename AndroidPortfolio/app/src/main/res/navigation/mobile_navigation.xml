@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.androidportfolio.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_MadLibs"
+        android:name="com.example.androidportfolio.ui.madlib.MadLibsFragment"
+        android:label="@string/menu_MadLibs"
+        tools:layout="@layout/fragment_madlibs" />
+
+    <fragment
+        android:id="@+id/nav_SciFi"
+        android:name="com.example.androidportfolio.ui.scifiname.SciFiFragment"
+        android:label="@string/menu_SciFi"
+        tools:layout="@layout/fragment_scifi" />
+
+    <fragment
+        android:id="@+id/nav_GNG"
+        android:name="com.example.androidportfolio.ui.gng.GNG"
+        android:label="@string/menu_gng"
+        tools:layout="@layout/fragment_gng" />
+
+    <fragment
+        android:id="@+id/nav_Pokemon"
+        android:name="com.example.androidportfolio.ui.Pokemon.PokemonFragment"
+        android:label="@string/pokemon"
+        tools:layout="@layout/fragment_pokemon" />
+
+    <fragment
+        android:id="@+id/nav_Doodle"
+        android:name="com.example.androidportfolio.ui.Doodle.DoodleFragment"
+        android:label="@string/doodle"
+        tools:layout="@layout/fragment_doodle" />
+</navigation>

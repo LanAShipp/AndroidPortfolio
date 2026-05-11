@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/outline_account_circle_24"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_MadLibs"
+            android:icon="@drawable/outline_article_24"
+            android:title="@string/menu_MadLibs" />
+        <item
+            android:id="@+id/nav_SciFi"
+            android:icon="@drawable/outline_change_circle_24"
+            android:title="@string/menu_SciFi" />
+        <item
+            android:id="@+id/nav_GNG"
+            android:icon="@drawable/outline_123_24"
+            android:title="@string/menu_gng"/>
+        <item
+            android:id="@+id/nav_Pokemon"
+            android:icon="@drawable/pokemon_image"
+            android:title="@string/favorite_pokemon"/>
+        <item
+            android:id="@+id/nav_Doodle"
+            android:icon="@drawable/doodle_vector"
+            android:title="@string/doodle"/>
+
+    </group>
+</menu>
